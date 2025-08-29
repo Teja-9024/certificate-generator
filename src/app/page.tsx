@@ -6,6 +6,8 @@ import html2canvas from 'html2canvas'
 export default function Home() {
   const [name, setName] = useState('')
   const [date, setDate] = useState('')
+  const [courseName, setCourseName] = useState('NextJS')
+  const [certificateId, setCertificateId] = useState('CIGhasdas 345')
   const certificateRef = useRef<HTMLDivElement>(null)
 
   const downloadCertificate = async () => {
@@ -106,15 +108,27 @@ export default function Home() {
                 
                 {/* Name overlay - positioned exactly over the center line */}
                 {name && (
-                  <div className="absolute top-[38%] left-1/2 transform -translate-x-1/2 text-xl font-thin text-black text-center">
+                  <div className="absolute top-[44%] left-1/2 transform -translate-x-1/2 text-[18px] font-bold text-black text-center">
                     {name}
+                  </div>
+                )}
+
+                {courseName && (
+                  <div className="absolute top-[64%] left-1/2 transform -translate-x-1/2 text-[12px] font-bold  text-center">
+                    {courseName}
                   </div>
                 )}
                 
                 {/* Date overlay - positioned exactly over the bottom-left line */}
                 {date && (
-                  <div className="absolute bottom-[17%] left-[25%] text-base text-black">
+                  <div className="absolute bottom-[12%] left-[29%] text-base text-black text-[12px]">
                     {new Date(date).toLocaleDateString()}
+                  </div>
+                )}
+
+                {certificateId && (
+                  <div className="absolute  left-[56%]  bottom-[2.5%] text-black text-[6.5px] font-bold p-0 m-0">
+                    {certificateId}
                   </div>
                 )}
               </div>
