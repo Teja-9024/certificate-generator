@@ -43,7 +43,7 @@ export default function Home() {
       yPct: 0.15,      // bottom ref → moves up/down from bottom
       yRef: 'bottom',
       align: 'left',
-      sizePctH: 0.020, // ~2% of height
+      sizePctH: 0.022, // ~2% of height
       autoFit: false,
       maxWidthPct: 0.25,
       color: '#000',
@@ -56,7 +56,7 @@ export default function Home() {
       yPct: 0.036,
       yRef: 'bottom',
       align: 'left',
-      sizePctH: 0.018, // ~1.8% of height
+      sizePctH: 0.028, // ~1.8% of height
       autoFit: false,
       maxWidthPct: 0.35,
       color: '#000',
